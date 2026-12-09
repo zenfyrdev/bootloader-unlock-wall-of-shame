@@ -35,21 +35,21 @@ Until recently, international Samsung devices (e.g. ones sold in Europe or Asia)
 > 
 > </details>
 
-The Galaxy XR, Samsung's XR headset, is **confirmed** to have an unlockable bootloader on launch firmware ``I610UEU1AYIA``.  
+The Galaxy XR, Samsung's XR headset, was **confirmed** to have an unlockable bootloader on the launch firmware ``I610UEU1AYIA``.  
 As of the December 9th, 2025 update (``I610UEU1AYKE``), the ability to unlock the bootloader was removed. The April 8th, 2026 update (``I610UEU2AZCI``) ships with a higher SW REV, which prevents downgrading to firmware with an unlockable bootloader (see more below).  
 If you are on firmware ``I610UEU1AYKE``, you can downgrade to earlier firmware with an unlockable bootloader (``I610UEU1AYIA``) by flashing with Odin.  
 **You cannot downgrade firmware below your current firmware's SW REV.**  
 **For example:** If you are on firmware ``I610UEU2AZF3``, you can downgrade to ``I610UEU2AZCI``, as they both have the same SW REV (``UEU2``).  
 [Firmware Update History](https://doc.samsungmobile.com/SM-I610/TXV/doc.html)  
-[Unlocked Bootloader Proof](https://x.com/SadlyItsBradley/status/1981549173565542669)
+[Unlocked bootloader proof](https://x.com/SadlyItsBradley/status/1981549173565542669)
 
 Snapdragon phones prior to the S7/Note7 (2016) can be officially unlocked regardless of region or are factory unlocked with no lock state, as long as it's not originally sold by a carrier like AT&T or Verizon. The Canadian S7 can also be unlocked as it uses an Exynos SoC, despite Canada normally being a Snapdragon region.
 
-**Be aware that unlocking a Samsung device will permanently trip Knox.** As a result, many Knox-based features will be broken. This includes, but not limited to: Samsung Pay, Pass, Flow, Health, Secure Folder, Secure Wi-Fi, Smart View. Furthermore, tripping Knox may serve as grounds for voiding your warranty.
+**Be aware that flashing an unsigned image on a Samsung device will permanently trip Knox.** As a result, many Knox-based features will be broken. This includes, but not limited to: Samsung Pay, Pass, Flow, Health, Secure Folder, Secure Wi-Fi, Smart View. Furthermore, tripping Knox may serve as grounds for voiding your warranty.
 
-There have been hardware issues caused by unlocking the bootloader, but these have been fixed for some regions. See [here][1] and [here][2]. As of late 2023, the Korean Galaxy Fold3 running OneUI 5 still disables the camera after unlocking, while EU/CN variants had fixed the issue.
+There have been hardware issues caused by unlocking the bootloader, but these have been fixed for some regions. See [here][1] and [here][2]. As of late 2023, the Korean Galaxy Fold3 running OneUI 5 would still disable the camera after unlocking, while the EU/CN variants had fixed the issue.
 
-As of September 2025, Galaxy Z Fold 5 also had the same camera disabling issue after unlocking the bootloader. After analyzing it, we found out it is a 'Security Mechanism' to prevent the user from 'taking photos' once they unlock the bootloader by providing a 'black screen' in the viewfinder. (Fixable by re-locking the bootloader)
+As of September 2025, Galaxy Z Fold 5 also had the same camera disabling issue after unlocking the bootloader. After analyzing it, we found out it is a 'Security Mechanism' to prevent the user from taking photos or using face recognition once they unlock the bootloader by providing a 'black screen' in the viewfinder. (Fixable by re-locking the bootloader if Knox isn't tripped.)
 
 Some devices, such as the Galaxy S25, Galaxy Tab S6 Lite, require an internet connection before the bootloader can be unlocked.
 

@@ -16,7 +16,7 @@ In addition, Chinese ROG phones sold under the Tecent ROG brand were never offic
 
 ## Unofficial unlocking
 
-Some ASUS phones released before 2023 can be unlocked using the [asuskey2 method][asuskey2]. Check the project's compatibility table for supported models and ABL (bootloader) versions.
+Some ASUS phones released before 2023 can be unlocked using the [asuskey2 method][asuskey2] or flashing an unlocked `asuskey2` partition. Check the project's compatibility table for supported models and ABL (bootloader) versions.
 
 ***
 Authored by [Ivy / Lost-Entrepreneur439](https://github.com/Lost-Entrepreneur439).<br/>

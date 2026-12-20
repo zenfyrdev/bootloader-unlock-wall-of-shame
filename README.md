@@ -61,6 +61,8 @@ The following manufacturers have made it completely impossible to unlock their d
 
 ### [Huawei](./brands/huawei/README.md)
 
+### [Infinix](./brands/infinix/README.md)
+
 ### [Meizu](./brands/meizu/README.md)
 
 ### [Panasonic](./brands/panasonic/README.md)
@@ -117,8 +119,6 @@ The following manufacturers require an internet connection and/or a waiting peri
 ### [Fairphone](./brands/fairphone/README.md)
 
 ### [Google/Nexus](./brands/google/README.md)
-
-### [Infinix](./brands/infinix/README.md)
 
 ### [itel](./brands/itel/README.md)
 

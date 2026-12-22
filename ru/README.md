@@ -20,7 +20,7 @@
 
 ## Что это?
 
-Все устройства Android поставляются с заблокированным загрузчиком (ABL). Это означает, что с момента включения устройство проверяет каждый загружаемый образ по известным доверенным ключам.
+Большинство устройств Android поставляются с заблокированным загрузчиком (ABL). Это означает, что с момента включения устройство проверяет каждый загружаемый образ по известным доверенным ключам.
 
 Разблокировка загрузчика позволяет устройству загружать образы, подписанные недоверенными ключами или вовсе не подписанные: например, кастомные ОС, ядра и recovery.
 
@@ -183,6 +183,9 @@ Kirin 620, 650, 655, 658, 659, 925, 935, 950, 960:<br/>
 На чипах Snapdragon 8E5/8E Qualcomm представила [уязвимость (CN)](https://www.cnblogs.com/sakrain/p/-/unlock-your-qualcomm) ([POC](https://github.com/kasnria001/qualcomm_gbl_exploit_poc)), при которой процесс загрузки не выполнял проверку подписи для Generic Bootloader, поэтому при наличии доступа на запись к разделу `efisp` было возможно выполнение произвольного кода.
 
 Хотя сама уязвимость является универсальной для платформы, для получения root-доступа и записи GBL требуются устройство-/OEM-специфические трюки. Некоторые из них существуют для [устройств Xiaomi](brands/xiaomi/README.md#snapdragon-8-elite8gen38gen28gen1).
+
+> [!NOTE]
+> Лежащее в основе внедрение команд в командную строку fastboot через Qualcomm ABL (`fastboot oem set-gpu-preemption` / `set-hw-fence-value` для загрузки с `androidboot.selinux=permissive`; см. [QualcommPermissive](https://github.com/NotAndrej/QualcommPermissive) и [qualcomm-gbl-exploit-checker](https://github.com/chkndrp/qualcomm-gbl-exploit-checker)) также затрагивает другие устройства Qualcomm. Источники на CoolAPK и [rootWithoutUnlockBootloaderList](https://github.com/lokey0905/rootWithoutUnlockBootloaderList/blob/main/README.en.md) показывают, что после перевода SELinux в permissive временный root может заработать и на телефонах не от Xiaomi при связке с другими методами повышения привилегий (такими как [Magica](https://github.com/vvb2060/Magica) через изолированные службы или другие OEM-специфичные службы).
 
 #### Другие
 

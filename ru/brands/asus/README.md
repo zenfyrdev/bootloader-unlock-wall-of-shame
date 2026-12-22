@@ -1,6 +1,6 @@
 # Asus
 
-- Вердикт: **⛔ Избегать любой ценой!**
+- Вердикт: **⛔ Избегать любой ценой!** (снят с производства)
 
 Изначально Asus позволяла разблокировать загрузчик через свой сайт, но в ноябре 2023 года сайт лёг «на обслуживание». Asus утверждала, что он вернётся, но этого не произошло.
 
@@ -14,6 +14,10 @@ Asus обещала вернуть программу разблокировки
 
 Китайские ROG-телефоны под брендом Tecent ROG никогда официально не были разблокируемы.
 
+## Неофициальная разблокировка
+
+Некоторые телефоны ASUS, выпущенные до 2023 года, можно разблокировать с помощью [метода asuskey2][asuskey2] или прошивки раздела `asuskey2` с разблокированным загрузчиком. Проверьте таблицу совместимости проекта для поддерживаемых моделей и версий ABL (загрузчика).
+
 ***
 Автор: [Ivy / Lost-Entrepreneur439](https://github.com/Lost-Entrepreneur439).<br/>
 
@@ -21,3 +25,4 @@ Asus обещала вернуть программу разблокировки
 [lawsuit]:https://www.androidpolice.com/asus-removed-bootloader-unlock-from-phones/
 [not coming back]:https://zentalk.asus.com/t5/zenfone-8/will-asus-ever-re-enable-zenfone-8-bootloader-unlocking-server/m-p/492219
 [200 usd unlock]:https://xdaforums.com/t/asus-says-they-will-unlock-my-bootloader-for-money.4685488/
+[asuskey2]:https://github.com/transaero21/asuskey2-bootloader-unlock

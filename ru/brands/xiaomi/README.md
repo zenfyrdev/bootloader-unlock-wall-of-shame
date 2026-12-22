@@ -17,7 +17,7 @@
 
 ## Требования к разблокировке устройства
 
-Устройства, выпускаемые с MIUI или HyperOS, требуют активации вашего телефона на серверах Xiaomi перед разрешением разблокировки. Вы можете разблокировать только один телефон за 30 дней и четыре телефона в год.
+Устройства, выпускаемые с MIUI или HyperOS, требуют активации вашего телефона на серверах Xiaomi перед разрешением разблокировки. Исторически можно было разблокировать один телефон за 30 дней и четыре телефона в год, но с 1 января 2025 года Xiaomi ограничивает это **одним устройством в год** (см. [требования HyperOS](#особенности-hyperos) ниже).
 
 После включения «Параметров разработчика» перейдите в «Настройки» > «Расширенные настройки» > «Параметры разработчика», включите OEM Unlock и откройте страницу «Статус разблокировки устройства». Если там указано «Заблокировано», вы можете продолжить, нажав кнопку «Добавить аккаунт и устройство», чтобы начать процесс.
 
@@ -40,7 +40,7 @@ Xiaomi сообщит вам, что требуется прямо сейчас,
 Вы можете продолжать использовать своё устройство как обычно и в любое время проверять инструмент разблокировки, чтобы узнать, сколько времени осталось. Тем временем НЕ удаляйте свой аккаунт Xiaomi и не сбрасывайте телефон к заводским настройкам — эти действия могут привести к сбросу отсчёта к исходному значению.
 
 > [!NOTE]
-> Для устройств на MIUI (не HyperOS) некоторые каналы на [Bilibili][bilibili-shutdown] утверждают, что сервер проверки Xiaomi был отключён.
+> Для устройств на MIUI (не HyperOS) некоторые каналы на [Bilibili][bilibili-shutdown] утверждают, что китайский сервер проверки Xiaomi был отключён.
 
 ## Особенности HyperOS
 
@@ -66,12 +66,18 @@ Xiaomi сообщит вам, что требуется прямо сейчас,
 
 ## Обходные пути и эксплойты
 
-### Snapdragon 8 Elite/8Gen3/8Gen2/8Gen1
+### Snapdragon 8 Elite Gen 5 (SM8750/SM8850)
 
-Все эти методы объединяют обход QCOM SELinux и уязвимости повышения привилегий в службе Xiaomi MQSAS.
+Эти методы объединяют ошибку внедрения параметров «fastboot» от Qualcomm, которая переводит SELinux в режим Permissive, с повышением привилегий в службе Xiaomi MQSAS (`miui.mqsas`), записывающим кастомное UEFI-приложение в раздел `efisp` (в котором на этой платформе отсутствует проверка разделов).
 
-- Серия Xiaomi 17, POCO F8 Ultra, Redmi K90 Pro Max с Security Patch до февраля 2026 года, [смотрите здесь][xda-qcom-1]
-- Серии Xiaomi 13, 14, 15, MIX Flip 2, Pad 8 Pro, Pad 6S Pro, Redmi K90/K80/K70/K60 Pro с Security Patch до января 2026 года, [смотрите здесь][xda-qcom-2]
+- Серия Xiaomi 17, POCO F8 Ultra, Redmi K90 Pro Max. Оригинальный эксплойт требовал Security Patch **до февраля 2026 года**, [смотрите здесь][xda-qcom-1]. Позднее инструменты из Coolapk/XDA обещают разблокировку **всех версий системы/прошивки** серии Xiaomi 17 и Redmi K90 Pro Max вообще без ограничений по уровню патча, [смотрите здесь][xda-qcom-3].
+
+### Snapdragon 8 Elite / 8Gen3 / 8Gen2 / 8Gen1
+
+Эти методы объединяют обход QCOM SELinux Permissive с повышением привилегий MQSAS.
+
+- Серии Xiaomi 13, 14, 15, MIX Flip 2, Pad 8 Pro, Pad 6S Pro, Redmi K90/K80/K70/K60 Pro с Security Patch до января 2026 года, [смотрите здесь][xda-qcom-2]. Поддержка с тех пор расширена на Redmi K80 Ultra, K90 Max, K90 Ultra и Turbo 5 Max, а процесс для других устройств SM8750 на патчах с февраля по июнь 2026 года был упрощён.
+- [mi_nobl_magisk][mi-nobl-magisk] и [mi_nobl_root][mi-nobl-root] используют то же внедрение параметров fastboot от Qualcomm (`androidboot.selinux=permissive`) и повышение привилегий `miui.mqsas.IMQSNative` для получения временного root через Magisk или KernelSU на заблокированном загрузчике.
 
 Теоретически возможно откатить прошивку и разблокировать устройства **не на UFS от Kioxia**, [используя EDL-программатор и инженерный ABL][firehose].
 
@@ -81,14 +87,14 @@ Xiaomi сообщит вам, что требуется прямо сейчас,
 
 ### Другое
 
-* **MlgmXyysd** — MlgmXyysd, разработчик оригинального скрипта обхода загрузчика, обнаружил новую уязвимость в устройствах Qualcomm, которая позволяет разблокировать загрузчик на большинстве телефонов с HyperOS 2 и 3. По некоторым источникам, вы можете связаться с ней на CoolAPK.
+* ~~**MlgmXyysd** — MlgmXyysd, разработчик оригинального скрипта обхода загрузчика, обнаружил новую уязвимость в устройствах Qualcomm, которая позволяет разблокировать загрузчик на большинстве телефонов с HyperOS 2 и 3. По некоторым источникам, вы можете связаться с ней на CoolAPK.~~ (не проверено)
 * ~~Некоторые пользователи утверждают, что посещение магазина Xiaomi и просьба к техническому специалисту откатить версию системы приводит к временному разблокированному состоянию. Некоторые сообщали о прошивке собственной системы в ходе этого процесса.~~
 * ~~[HyperSploit][hypersploit] — более новый вариант. Это простая в использовании программа без внешних зависимостей.~~ Подтверждено, что устранено по состоянию на HyperOS версии 2.0.203.0. По-прежнему работает на старых версиях.
 * ~~[Xiaomi-HyperOS-BootLoader-Bypass][xiaomi-hyperos-bootLoader-bypass] — оригинальное доказательство концепции, но оно написано на PHP и его утомительно настраивать.~~ То же, что и выше.
 
 ## Дополнительное чтение
 
-- [Вопросы опросника Xiaomi BootLoader][bootloader-questionnaire] – собранные сообществом заметки и детали экзамена.
+- [Вопросы опросника Xiaomi BootLoader][bootloader-questionnaire] – экзамен был удалён.
 - [Awesome Xiaomi Bootloader Unlock][awesome-bootloader-unlock]
 - [Некоторые исследования загрузчика, используемого в телефонах Xiaomi][xiaomi-bootloader]
 
@@ -121,6 +127,7 @@ Xiaomi сообщит вам, что требуется прямо сейчас,
 [quota-error-problem]: https://github.com/zenfyrdev/bootloader-unlock-wall-of-shame/issues/287
 [xda-qcom-1]: https://xdaforums.com/t/xiaomi17-series-and-pocof8ultra-redmi-k90-pro-max-unlock-bootloader-xiaomi8elite5seriesbootloader-unlock.4781439/
 [xda-qcom-2]: https://xdaforums.com/t/guide-breakthrough-free-offline-bootloader-unlock-for-cn-xiaomi15-pro-ultra-redmi-k90-sd-8-elite-also-support-8g2-8g3-no-cn-exam-required.4786790/
+[xda-qcom-3]: https://xdaforums.com/t/xiaomi-17-series-redmi-k90-pro-max-bootloader-unlock-for-all-systems-versions.4795002/
 [gmt+8]:https://time.is/GMT%208
 [offici5l]:https://offici5l.github.io
 [py-miunlock]:https://github.com/offici5l/MiUnlockTool
@@ -130,3 +137,5 @@ Xiaomi сообщит вам, что требуется прямо сейчас,
 [edl-unlock]: https://github.com/Giovix92/EDLUnlock
 [bootloader-questionnaire]: https://github.com/MlgmXyysd/Xiaomi-BootLoader-Questionnaire
 [awesome-bootloader-unlock]: https://github.com/topminipie/awesome-xiaomi-bootloader-unlock
+[mi-nobl-magisk]: https://github.com/Skorpion96/mi_nobl_magisk
+[mi-nobl-root]: https://github.com/xunchahaha/mi_nobl_root

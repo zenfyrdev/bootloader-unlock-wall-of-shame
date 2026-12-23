@@ -42,4 +42,6 @@ Safe but be aware of one carrier
 ### [Mobily](./brands/Mobily/README.md)
 
 ### [Zain](./brands/Zain/README.md)
-(Note: Zain is available in most GCC countries like Bahrain and Kuwait, as is STC.)
+(Note: Zain(excluding Salam despite being their partner) is available in most GCC countries like Bahrain and Kuwait, as is STC.)
+
+### [Salam](./brands/Salam/README.md)

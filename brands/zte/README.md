@@ -2,8 +2,7 @@
 
 > 🧹 This page is missing a lot of info!
 
-- Verdict: **🍅 Just terrible!**
-- Verdict: **⛔ Avoid at all costs!** (Unisoc)
+- Verdict: **⛔ Avoid at all costs!**
 
 ## Newer devices (Snapdragon 8850/8750) 
 Newer Snapdragon devices are unlockable with an exploit, including Redmagic 11 and 10, Nubia Z80 and Z70 series, and perhaps a few more (exact list unclear). Some devices require a certain security patch, while others don't. https://xdaforums.com/t/red-magic-11-pro-guide-bootloader-unlock-free-also-support-rm10-pad3pro-z70u-z80u-unlock-zte-family-toolbox.4780930/. However, the developer has recently come under scrutiny, so it's unlikely that future devices will be supported (RM12, Z90, etc.)
@@ -20,7 +19,7 @@ As for non-nubia ZTE devices:
 Old devices (pre Android 8):<br/>
 [xdaforums.com][pre-android-8]
 
-Devices Until Android 11 with engineering firmware:<br/>
+Devices until Android 11 with engineering firmware:<br/>
 [xdaforums.com][until-android-11-few-models]
 
 There is also a chance that your device is vulnerable to one of the MTK or Unisoc [exploits](../../README.md#universal-soc-based-methods).

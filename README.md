@@ -79,6 +79,8 @@ The following manufacturers have made it completely impossible to unlock their d
 
 ### [Windows phones](./brands/winphones/README.md)
 
+### [ZTE/nubia/Redmagic](./brands/zte/README.md)
+
 ### Carrier-Locked Devices
 
 > [!NOTE]
@@ -109,8 +111,6 @@ The following manufacturers allow unlocking under certain conditions, such as re
 ### [Oukitel](./brands/oukitel/README.md)
 
 ### [Xiaomi/Redmi/POCO](./brands/xiaomi/README.md)
-
-### [ZTE/nubia/Redmagic](./brands/zte/README.md)
 
 ## ⚠️ Proceed with caution!
 

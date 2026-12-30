@@ -25,7 +25,6 @@ Hikari Calyx has a repo with engineering bootloaders for some other models. [fih
 Models 7.2, 8.3 and 5.3 can be unlocked offline, while others may require HMD Device Kit **which is not public and requires a service account.**
 
 ***
-Windows Phone info by [Ivy / Lost-Entrepreneur439](https://github.com/Lost-Entrepreneur439).<br/>
 Updated info provided by [Hikari Calyx](https://github.com/HikariCalyx).<br/>
 Authored by [zenfyr](https://zenfyr.dev).
 

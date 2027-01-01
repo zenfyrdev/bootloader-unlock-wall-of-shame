@@ -61,6 +61,8 @@ The following manufacturers have made it completely impossible to unlock their d
 
 ### [Huawei](./brands/huawei/README.md)
 
+### [HTC](./brands/htc/README.md)
+
 ### [Infinix](./brands/infinix/README.md)
 
 ### [Meizu](./brands/meizu/README.md)
@@ -99,8 +101,6 @@ The following manufacturers allow unlocking under certain conditions, such as re
 ### [HMD/Nokia](./brands/nokia/README.md)
 
 ### [Honor](./brands/honor/README.md)
-
-### [HTC](./brands/htc/README.md)
 
 ### [LG](./brands/lg/README.md)
 

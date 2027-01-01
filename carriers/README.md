@@ -35,7 +35,6 @@ If you buy a used Sony or Sharp phone, there's a high chance it will be locked t
 ### [SoftBank/y!mobile](./brands/softbank/README.md)
 
 ## Saudi Arabia
-Safe but be aware of one carrier
 
 ### [STC](./brands/STC/README.md)
 

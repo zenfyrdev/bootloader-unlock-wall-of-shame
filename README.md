@@ -1,6 +1,6 @@
 ![Banner. A lock and a key on fire on the left and the text 'Bootloader Unlock: Wall of Shame' on the right.](./misc/banner/banner.jpg)
 
-Keeping track of companies that "care about your data 🥺"
+Keeping track of companies that 'care about your data 🥺'
 
 [Switch to Russian translation](ru/README.md)
 
@@ -61,6 +61,8 @@ The following manufacturers have made it completely impossible to unlock their d
 
 ### [Huawei](./brands/huawei/README.md)
 
+### [HTC](./brands/htc/README.md)
+
 ### [Infinix](./brands/infinix/README.md)
 
 ### [Meizu](./brands/meizu/README.md)
@@ -78,8 +80,6 @@ The following manufacturers have made it completely impossible to unlock their d
 ### [Vsmart](./brands/Vsmart/README.md)
 
 ### [Windows phones](./brands/winphones/README.md)
-
-### [ZTE/nubia/Redmagic](./brands/zte/README.md)
 
 ### Carrier-Locked Devices
 
@@ -100,8 +100,6 @@ The following manufacturers allow unlocking under certain conditions, such as re
 
 ### [Honor](./brands/honor/README.md)
 
-### [HTC](./brands/htc/README.md)
-
 ### [LG](./brands/lg/README.md)
 
 ### [Motorola/Lenovo/NEC](./brands/motorola/README.md)
@@ -111,6 +109,9 @@ The following manufacturers allow unlocking under certain conditions, such as re
 ### [Oukitel](./brands/oukitel/README.md)
 
 ### [Xiaomi/Redmi/POCO](./brands/xiaomi/README.md)
+
+### [ZTE/nubia/Redmagic](./brands/zte/README.md)
+
 
 ## ⚠️ Proceed with caution!
 

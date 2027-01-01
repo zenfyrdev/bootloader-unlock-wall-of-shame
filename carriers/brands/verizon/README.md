@@ -1,4 +1,4 @@
-# Verizon/Visible/Tracfone/Simple Mobile/Walmart Family Mobile
+# Verizon/Visible/Tracfone/Simple Mobile/Walmart Family Mobile/Mint Mobile
 
 - Verdict: **⛔ Avoid at all costs!**
 
